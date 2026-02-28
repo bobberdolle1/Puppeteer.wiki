@@ -1,6 +1,6 @@
 # 🛡️ Безопасность
 
-PersonaForge включает многоуровневую защиту от злоупотреблений.
+Puppeteer включает многоуровневую защиту от злоупотреблений.
 
 ## Защита от Prompt Injection
 
@@ -131,7 +131,7 @@ RUST_LOG=info
 
 Нашёл уязвимость? Не создавай публичный issue!
 
-См. [SECURITY.md](https://github.com/bobberdolle1/PersonaForge/blob/main/SECURITY.md)
+См. [SECURITY.md](https://github.com/bobberdolle1/Puppeteer/blob/main/SECURITY.md)
 
 ---
 

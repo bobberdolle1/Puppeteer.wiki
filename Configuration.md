@@ -18,7 +18,7 @@ DATABASE_URL=sqlite:persona_forge.db
 # ═══════════════════════════════════════════════════════════════
 TELOXIDE_TOKEN=your_bot_token        # Токен от @BotFather
 OWNER_ID=123456789                   # Твой Telegram ID
-BOT_NAME=PersonaForge                # Имя бота (опционально)
+BOT_NAME=Puppeteer                # Имя бота (опционально)
 
 # ═══════════════════════════════════════════════════════════════
 # DATABASE

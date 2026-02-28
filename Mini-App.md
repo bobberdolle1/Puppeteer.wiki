@@ -39,7 +39,7 @@ cloudflared tunnel --url http://localhost:8080
 2. Отправь `/newapp`
 3. Выбери своего бота
 4. Заполни:
-   - **Название**: PersonaForge Panel
+   - **Название**: Puppeteer Panel
    - **Описание**: Owner control panel
    - **URL**: `https://your-tunnel-url.com`
 

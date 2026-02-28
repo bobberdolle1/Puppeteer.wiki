@@ -1,6 +1,6 @@
 # 🤝 Контрибьютинг
 
-Спасибо за интерес к PersonaForge!
+Спасибо за интерес к Puppeteer!
 
 ## Как помочь
 
@@ -14,8 +14,8 @@
 ## Быстрый старт
 
 ```bash
-git clone https://github.com/bobberdolle1/PersonaForge.git
-cd PersonaForge
+git clone https://github.com/bobberdolle1/Puppeteer.git
+cd Puppeteer
 cp .env.example .env
 cargo run
 ```
@@ -47,6 +47,6 @@ docs(readme): add Mini App setup
 
 ## Ссылки
 
-- [CONTRIBUTING.md](https://github.com/bobberdolle1/PersonaForge/blob/main/CONTRIBUTING.md)
-- [Issues](https://github.com/bobberdolle1/PersonaForge/issues)
-- [Discussions](https://github.com/bobberdolle1/PersonaForge/discussions)
+- [CONTRIBUTING.md](https://github.com/bobberdolle1/Puppeteer/blob/main/CONTRIBUTING.md)
+- [Issues](https://github.com/bobberdolle1/Puppeteer/issues)
+- [Discussions](https://github.com/bobberdolle1/Puppeteer/discussions)

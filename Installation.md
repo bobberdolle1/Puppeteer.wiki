@@ -10,8 +10,8 @@
 
 ```bash
 # Клонируй репозиторий
-git clone https://github.com/bobberdolle1/PersonaForge.git
-cd PersonaForge
+git clone https://github.com/bobberdolle1/Puppeteer.git
+cd Puppeteer
 
 # Скопируй конфиг
 cp .env.example .env
@@ -27,8 +27,8 @@ cargo run --release
 
 ```bash
 # Клонируй репозиторий
-git clone https://github.com/bobberdolle1/PersonaForge.git
-cd PersonaForge
+git clone https://github.com/bobberdolle1/Puppeteer.git
+cd Puppeteer
 
 # Настрой .env
 cp .env.example .env
@@ -40,7 +40,7 @@ docker-compose up --build
 
 ## Способ 3: Готовый бинарник
 
-Скачай бинарник для своей платформы из [Releases](https://github.com/bobberdolle1/PersonaForge/releases):
+Скачай бинарник для своей платформы из [Releases](https://github.com/bobberdolle1/Puppeteer/releases):
 
 - `persona-forge-linux-amd64.tar.gz` — Linux x64
 - `persona-forge-linux-arm64.tar.gz` — Linux ARM64
@@ -56,7 +56,7 @@ cp .env.example .env
 nano .env
 
 # Запусти
-./PersonaForge
+./Puppeteer
 ```
 
 ## Установка Ollama
@@ -77,7 +77,7 @@ ollama pull llava
 
 1. Открой [@BotFather](https://t.me/BotFather) в Telegram
 2. Отправь `/newbot`
-3. Введи имя бота (например: `PersonaForge`)
+3. Введи имя бота (например: `Puppeteer`)
 4. Введи username (например: `my_persona_forge_bot`)
 5. Скопируй токен в `.env` → `TELOXIDE_TOKEN`
 
